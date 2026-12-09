@@ -25,8 +25,8 @@ Combina o servidor MCP [`excel-mcp-server`](https://github.com/haris-musa/excel-
 ## Instalação rápida
 
 ```bash
-git clone https://github.com/professor-rafael-selvagio/mcp-antigravity-mac.git
-cd mcp-antigravity-mac
+git clone https://github.com/professor-rafael-selvagio/excel-mcp-server-for-mac.git
+cd excel-mcp-server-for-mac
 chmod +x install.sh
 ./install.sh
 ```
