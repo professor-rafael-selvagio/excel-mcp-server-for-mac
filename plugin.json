@@ -1,0 +1,14 @@
+{
+  "name": "excel",
+  "displayName": "Excel",
+  "version": "1.0.0",
+  "author": "Professor Rafael Selvagio",
+  "repository": "https://github.com/professor-rafael-selvagio/mcp-antigravity-mac",
+  "description": "Automação de planilhas Excel (.xlsx) no macOS via Excel MCP Server: leitura, escrita, fórmulas, formatação, tabelas, gráficos, análise de dados e edição ao vivo via AppleScript.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Crie uma planilha ControleVendas.xlsx com tabela de vendas, fórmulas de total e gráfico",
+    "Leia e analise os dados da minha planilha Excel e resuma os principais indicadores",
+    "Formate os cabeçalhos, aplique formato de moeda e ajuste a largura das colunas"
+  ]
+}

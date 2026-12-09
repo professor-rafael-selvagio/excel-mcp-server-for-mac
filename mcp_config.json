@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "excel-mcp": {
+      "command": "uvx",
+      "args": ["excel-mcp-server", "stdio"]
+    }
+  }
+}
